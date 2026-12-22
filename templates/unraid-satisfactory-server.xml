@@ -13,7 +13,7 @@
   <Category>GameServers:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://img2.storyblok.com/fit-in/0x200/filters:format(webp)/f/110098/268x268/d1ebbafe03/logo.png</Icon>
+  <Icon>https://raw.githubusercontent.com/sems/unraid-templates/master/images/unraid-satisfactory-server-icon.webp</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
